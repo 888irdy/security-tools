@@ -1,0 +1,5 @@
+requests>=2.31.0
+click>=8.1.0
+flask>=3.0.0
+pyjwt>=2.8.0
+colorama>=0.4.6
